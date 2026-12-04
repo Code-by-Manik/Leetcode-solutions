@@ -1,13 +1,13 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
-
         char str[] = s.toCharArray();
-        Set<Character> set = new HashSet<>();
-
         int i=0;
-        int j =0;
-        int max = 0;
+        int j=0;
+        int len=0;
+        int max=len;
+        Set<Character> set = new HashSet<>();
         while(j<s.length()){
+
             while(set.contains(str[j])){
                 set.remove(str[i]);
                 i++;
@@ -15,12 +15,13 @@ class Solution {
 
             set.add(str[j]);
 
-            int len = j-i+1;
+            len = j-i+1;
+            max = Math.max(len,max);
 
-            if(len > max) max = len;
             j++;
+
+
         }
-        
         return max;
     }
 }
