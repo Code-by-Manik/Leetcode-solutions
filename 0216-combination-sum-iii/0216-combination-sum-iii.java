@@ -2,8 +2,9 @@ class Solution {
 
     static void helper(int n,int target,int idx,int sum, List<Integer> list,List<List<Integer>> ans){
         if(list.size() == n && sum == target){
-            if(!ans.contains(list))
+
             ans.add(new ArrayList<>(list));
+            return;
         }
         if(idx>9 || sum > target) return;
         list.add(idx);
