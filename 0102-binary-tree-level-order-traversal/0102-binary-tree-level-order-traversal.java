@@ -14,40 +14,33 @@
  * }
  */
 class Solution {
-    static int levels(TreeNode root){
-        if(root == null) return 0;
-        
-        return 1 + Math.max(levels(root.left),levels(root.right));
-        
-    }
-    
-    static void triversal(TreeNode root,int curr,int target,List<Integer> ans){
-        if(root==null) return;
-        
-        if(curr==target){
-            ans.add(root.val);
-            return;
-        }
-        
-        
-        
-        triversal(root.left,curr+1,target,ans);
-        triversal(root.right,curr+1,target,ans);
-        
-    }
     public List<List<Integer>> levelOrder(TreeNode root) {
         if(root==null) return new ArrayList<>();
-        
-        int level = levels(root);
         List<List<Integer>> ans = new ArrayList<>();
-        for(int i=1;i<=level;i++){
-            List<Integer> list = new ArrayList<>();
+        Queue<TreeNode> q = new LinkedList<>();
 
-            triversal(root,1,i,list);
+        q.add(root);
 
+        while(!q.isEmpty()){
+            int size = q.size();
+        List<Integer> list = new ArrayList<>();
+
+            for(int i=0;i<size;i++){
+                
+                TreeNode curr = q.poll();
+
+                if(curr.left!=null) q.add(curr.left);
+                if(curr.right!=null) q.add(curr.right);
+
+
+                list.add(curr.val);
+
+            }
             ans.add(list);
+
         }
-        
+
         return ans;
+        
     }
 }
