@@ -13,22 +13,22 @@ class Solution {
         
         // down
         if(helper(board,x+1,y,idx+1,w)){
-            board[x][y] = w[idx];
+            // board[x][y] = w[idx];
             return true;
         }
         // up
         if(helper(board,x-1,y,idx+1,w)){
-            board[x][y] = w[idx];
+            // board[x][y] = w[idx];
             return true;
         }
         // left
         if(helper(board,x,y-1,idx+1,w)){
-            board[x][y] = w[idx];
+            // board[x][y] = w[idx];
             return true;
         }
         //right
         if(helper(board,x,y+1,idx+1,w)){
-            board[x][y] = w[idx];
+            // board[x][y] = w[idx];
             return true;
         }
     board[x][y] = w[idx];
