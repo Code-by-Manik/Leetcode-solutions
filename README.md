@@ -609,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Code-by-Manik/Leetcode-solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Code-by-Manik/Leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Code-by-Manik/Leetcode-solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/Code-by-Manik/Leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/Code-by-Manik/Leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Coloring
 | Problem Name | Difficulty |
